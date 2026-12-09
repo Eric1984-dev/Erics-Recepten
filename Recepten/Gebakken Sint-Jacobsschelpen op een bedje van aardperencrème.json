@@ -1,0 +1,26 @@
+{
+  "naam": "Gebakken Sint-Jacobsschelpen op een bedje van aardperencrème",
+  "slug": "Sint-Jacobsschelpen",
+  "categorie": "Belgisch",
+  "personen": 1,
+  "moeilijkheid": "Makkelijk",
+  "bereidingstijd": "30min",
+  "ingrediënten": [
+    { "naam": "Aardperen", "hoeveelheid": "150 g" },
+    { "naam": "Sint-Jacobsschelpen", "hoeveelheid": "8 stuks" },
+    { "naam": "Melk", "hoeveelheid": "5 dl" },
+    { "naam": "Room", "hoeveelheid": "een scheut" },
+    { "naam": "Boter", "hoeveelheid": "40 gr" },
+    { "naam": "Laurierblad", "hoeveelheid": "1" },
+    { "naam": "look", "hoeveelheid": "1 klein teentje" },
+ 
+  ],
+   "bereiding": [
+    "Schil de aardperen, snijd ze in blokjes en doe ze in een pot met de melk en wat water. Voeg er het teentje look, een snuifje grof zout en het laurierblad aan toe en breng het geheel aan de kook.",
+"Laat ze koken tot ze zacht zijn (20-tal minuten) en giet ze af.",
+"Doe de aardperen in een blender en voeg er een scheutje room en een klontje boter aan toe. Mix alles tot een gladde crème.",
+    "Kruid de Sint-Jakobsschelpen met peper en zout. Bak ze kort en krachtig aan beide kanten in de hete boter.",
+    "Schep de aardperencrème op een diep bord en schik er de Sint-jacobsschelpen bovenop.",
+"Smullen maar!"
+  ]
+}
