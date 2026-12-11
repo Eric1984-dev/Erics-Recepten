@@ -80,7 +80,9 @@ $$;
 revoke all on function public.submit_recipe_rating(text, uuid, smallint) from public, anon, authenticated;
 grant execute on function public.submit_recipe_rating(text, uuid, smallint) to anon, authenticated;
 
-create or replace view public.recipe_rating_summary as
+-- The browser can read this aggregate, but not the underlying rating tables.
+create or replace view public.recipe_rating_summary
+with (security_invoker = false) as
 select
   recipe_id,
   count(*)::integer as rating_count,
